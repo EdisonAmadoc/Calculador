@@ -1,0 +1,147 @@
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.calculadora-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 60px auto;
+  padding: 35px;
+  width: 380px;
+  border-radius: 25px;
+
+  /* Fondo sólido con degradado */
+  background: linear-gradient(135deg, #fdfdfd, #ececec);
+
+  /* Sombras elegantes */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ====== PANTALLA RESULTADO ====== */
+.resultado {
+  font-size: 2.8rem;
+  color: #111; /* números siempre visibles */
+  font-family: "Roboto Mono", monospace;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: right;
+  width: 100%;
+  padding: 18px 20px;
+
+  background: #ffffff;
+  border-radius: 15px;
+  border: 2px solid #ddd;
+
+  box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* ====== BOTONERA ====== */
+.botonera {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  width: 100%;
+  padding-top: 20px;
+}
+
+/* ====== BOTONES GENERALES ====== */
+button,
+.Button {
+  background: #f7f7f7;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 100%;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+button:hover,
+.Button:hover {
+  background: #eaeaea;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+button:active,
+.Button:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== BOTONES DE OPERACIÓN ====== */
+button:nth-of-type(2),
+button:nth-of-type(3),
+button:nth-of-type(4),
+button:nth-of-type(5),
+button:nth-of-type(6) {
+  background: #3498db;
+  color: #fff;
+  font-weight: 700;
+}
+
+button:nth-of-type(2):hover,
+button:nth-of-type(3):hover,
+button:nth-of-type(4):hover,
+button:nth-of-type(5):hover,
+button:nth-of-type(6):hover {
+  background: #2980b9;
+}
+
+/* ====== BOTÓN IGUAL ====== */
+button:last-of-type {
+  background: #1abc9c;
+  color: #fff;
+  font-weight: 700;
+  grid-column: span 2; /* ocupa dos columnas */
+}
+
+button:last-of-type:hover {
+  background: #16a085;
+}
+
+/* ====== BOTÓN LIMPIAR ====== */
+button:first-of-type {
+  background: #e74c3c;
+  color: #fff;
+  font-weight: 700;
+}
+
+button:first-of-type:hover {
+  background: #c0392b;
+}
+
+/* ====== BOTONES NUMÉRICOS ====== */
+button:nth-child(n + 7):nth-child(-n + 15) {
+  background: #ecf0f1;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+/* ====== BOTONES PERSONALIZADOS ====== */
+.Button {
+  background: #95a5a6;
+  font-size: 1.3rem;
+  color: #fff;
+  font-weight: 600;
+}
